@@ -1,0 +1,6 @@
+# Local editor / Claude settings
+.claude/
+
+# Original scans: includes marksheets with grades and personal details.
+# The website uses the copies in assets/certs/ instead.
+assets/Certificates/
